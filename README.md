@@ -26,6 +26,7 @@ Get live unblocked links, support, and hang out with the community!
 * [Nexus](https://nexus-unblocked.lol)
 * [Pastpapergenie](https://pastpapergenie.co.uk/)
 * [Dancing Bunny GN](https://cdn.jsdelivr.net/gh/ltorl/dancing-bunny/index.svg)
+* [MonkeyCalc.com](https://monkeycalc.com)
 
 ---
 
